@@ -17,6 +17,7 @@
 * Server roles
 * Chat bots, maybe fake users online
 * Adding images, emojis
+* Functional search bar
 * Settings
 * More discord-specific features
 
