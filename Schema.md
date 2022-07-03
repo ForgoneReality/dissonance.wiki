@@ -28,16 +28,17 @@ four digit id must have 4 digits and all are numbers from 0-9
 
 
 ## `servers`
-| Column Name   | Data Type | Details                   |
-|---------------|-----------|---------------------------|
-| `id`          | integer   | not null, primary key     |
-| `server_link` | string    | not null, indexed, unique |
-| `name`        | string    | not null                  |
-| `owner`       | string    | not null                  |
-| `created_at`  | datetime  | not null                  |
-| `updated_at`  | datetime  | not null                  |
+| Column Name   | Data Type | Details                                   |
+|---------------|-----------|-------------------------------------------|
+| `id`          | integer   | not null, primary key                     |
+| `server_link` | string    | not null, indexed, unique                 |
+| `name`        | string    | not null                                  |
+| `owner_id`    | integer   | not null, indexed, foreign_key            |
+| `created_at`  | datetime  | not null                                  |
+| `updated_at`  | datetime  | not null                                  |
 
 * index on `server_link, unique: true`
+* index_on `owner_id`
 * has_many `servers_joined`
 * has_many `users` through `servers_joined`
 * has_many `channels`
