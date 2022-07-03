@@ -43,6 +43,7 @@ four digit id must have 4 digits and all are numbers from 0-9
 * has_many `users` through `servers_joined`
 * has_many `channels`
 * has_many `roles`
+* belongs_to `user` as `owner`
 (Not sure)
 Maybe channel messages and stuff idk, for easier searches not sure yet. Maybe bots also in here. Banned users list?
 Server_link may be optional, may just let everyone in
