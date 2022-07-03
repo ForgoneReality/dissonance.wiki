@@ -57,7 +57,7 @@ Server_link may be optional, may just let everyone in
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-* index on `[user1_id, user2_id]`
+* index on `[user1_id, user2_id], unique: true`
 * has_many `users` through `conversations_joined`
 * has_many `messages`
 
