@@ -78,7 +78,7 @@ Server_link may be optional, may just let everyone in
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `name`        | string    | not null, indexed, unique      |
-| `description  | string    |                                |
+| `description`  | string    |                                |
 | `server_id`   | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
