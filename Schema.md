@@ -97,11 +97,13 @@ Server_link may be optional, may just let everyone in
 | `author_id`   | integer   | not null, indexed, foreign key |
 | `location_id` | integer   | not null, indexed, foreign key |
 | `type`        | string    | not null                       |
+| `pinned`      | boolean   |                                |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
 * index on `author_id, location_id`
 * once search bar implemented, author_id will need an index for faster search-up. maybe content does too
+* set pin default to be false, and also make sure its in true/false
 * limit on body?
 
 
