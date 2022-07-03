@@ -7,20 +7,22 @@
 | `email`           | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `username`        | string    | not null                  |
-| `full_username`   | string    | not null, indexed, unique |
+| `fourdigit_id`    | integer   | not null                 |
 | `usertype`        | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
 * index on `email, unique: true`
-* index on `full_username, unique: true`
+* index on `[username, fourdigit_id], unique: true`
 * index on `session_token, unique: true`
 * has_many `users` as `friends`
 * has_many `conversations` through `conversations_joined`
 * has_many `servers_joined`
 * has_many `servers` through `servers_joined`
 * has_many `servers` as `servers_owned`
+four digit id must have 4 digits and all are numbers from 0-9
+
 
 
 ## `servers`
@@ -40,7 +42,7 @@
 * has_many `roles`
 (Not sure)
 Maybe channel messages and stuff idk, for easier searches not sure yet. Maybe bots also in here. Banned users list?
-
+Server_link may be optional, may just let everyone in
 
 ## `conversations`
 | Column Name   | Data Type | Details                        |
