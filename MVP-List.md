@@ -11,7 +11,8 @@
 * Users able to create new servers
 ### 5. Messages (July 12-14)
 * Be able to chat with another user on the fly via Websockets
-### 6. Good styling and visuals to look like actual discord (July 15-18)
+### 6. Styling (July 15-18)
+* CSS and visuals to replicate actual discord
 ### 7. Production README (July 2-17)
 
 ### Bonus: (July 18-22)
