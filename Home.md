@@ -1,6 +1,8 @@
-Welcome to the dissonance wiki!
+Welcome to the Dissonance, my duplicate site of discord. 
 
 # Design Documents
-[MVP List](https://github.com/ForgoneReality/dissonance/wiki/MVP-List)
+* [MVP List](https://github.com/ForgoneReality/dissonance/wiki/MVP-List)
 
-[Schema](https://github.com/ForgoneReality/dissonance/wiki/Schema)
+* [Schema](https://github.com/ForgoneReality/dissonance/wiki/Schema)
+
+* [Sample State](https://github.com/ForgoneReality/dissonance/wiki/Sample-State)
