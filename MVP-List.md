@@ -1,9 +1,9 @@
 # MVP List
 
-### 1. Hosting on Heroku (July 2)
-### 2. General Project Setup (July 3-6)
+### 1. Hosting on Heroku (July 7)
+### 2. General Project Setup (July 7-8)
 * Rails, React, etc.
-### 3. Servers, Accounts, and Messages (July 7-10)
+### 3. Servers, Accounts, and Messages (July 9-10)
 * Make the structure of Dissonance app
 * Be able to communicate via both servers and DMs
 * Demo account
