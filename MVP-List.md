@@ -23,13 +23,11 @@
 ### 7. Production README (July 2-17)
 
 ### Bonus: (July 18-22)
-* Server roles
 * Chat bots, maybe fake users online
-* Adding images, emojis
+* Adding emojis (reactions?)
 * Functional search bar
 * Settings
 * More discord-specific features
 * Notifications
-* Reactions
 
 Note: This is a timeline for bare minimum, try to be a few days ahead to get more of bonuses done well
