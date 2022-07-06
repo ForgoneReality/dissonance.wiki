@@ -1,5 +1,7 @@
 Welcome to the Dissonance, my duplicate site of discord. 
 
+[Link](google.com)
+
 # Design Documents
 * [MVP List](https://github.com/ForgoneReality/dissonance/wiki/MVP-List)
 
