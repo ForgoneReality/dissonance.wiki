@@ -116,7 +116,19 @@
 
 		Images/Reactions/Etc
 	},
-	errors/session/ui/etc
+
+	ui: 
+	{
+		loading: false
+	},
+	session: {
+		currentUserID: 1
+	},
+	errors:{
+		login: ["Invalid username or password"],
+		server: ["Invalid Server Name"],
+		channel: ["Invalid channel name"]
+	}
 }
 
 ```
