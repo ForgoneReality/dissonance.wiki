@@ -1,3 +1,4 @@
+```js
 {
 	entities:
 	{
@@ -118,3 +119,4 @@
 	errors/session/ui/etc
 }
 
+```
