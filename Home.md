@@ -1,4 +1,4 @@
-Welcome to the Dissonance, my duplicate site of discord. 
+Welcome to the Dissonance, my duplicate site of discord! It includes communications via servers and direct messages, channels and roles, as well as images and reactions. It also includes some rudimentary chat bots to make the site seem a little less empty
 
 [Link](https://google.com)
 
