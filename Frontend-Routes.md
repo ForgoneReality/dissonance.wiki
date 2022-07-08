@@ -7,14 +7,14 @@
 ---
 
 * `/conversations`
-  * `conversationIndex`
-  * `conversation/:convoId` (if selected)
+  * `ConversationIndex`
+  * `Conversation/:convoId` (if selected)
 
 * `/servers/:serverId/:channelId`
-  * `serverIndex`
-  * `channelIndex`
-  * `memberIndex`
-  * `channelMessages`
+  * `ServerIndex`
+  * `ChannelIndex`
+  * `MemberIndex`
+  * `ChannelMessages`
 
 * `/logout`
 
