@@ -37,7 +37,7 @@ four digit id must have 4 digits and all are numbers from 0-9
 | `updated_at`  | datetime  | not null                                  |
 
 * index on `server_link, unique: true`
-* has_many `servers_joined`
+* has_many `users_joined`
 * has_many `users` through `servers_joined`
 * has_many `channels`
 * has_many `roles`
