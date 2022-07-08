@@ -1,28 +1,28 @@
-* GET 
-  * / StaticPagesController#root
+* `GET`
+  * `/ StaticPagesController#root`
 
-* /login
-  * LoginForm
+* `/login`
+  * `LoginForm`
 
-* /register
-  * RegisterForm
+* `/register`
+  * `RegisterForm`
 
 ---
 
-* /conversations
-  * conversationIndex
-  * conversation/:convoId (if selected)
+* `/conversations`
+  * `conversationIndex`
+  * `conversation/:convoId` (if selected)
 
-* /servers/:serverId/:channelId
-  * serverIndex
-  * channelIndex
-  * memberIndex
-  * channelMessages
+* `/servers/:serverId/:channelId`
+  * `serverIndex`
+  * `channelIndex`
+  * `memberIndex`
+  * `channelMessages`
 
-* /logout
+* `/logout`
 
-* Settings Modal
-* User-Profile Modal
+* `Settings Modal`
+* `User-Profile Modal`
 * Server Settings Modal (optional)
 * Notifications Modal (optional)
 * Friends-list Modal (optional)
