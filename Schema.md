@@ -102,7 +102,7 @@ Server_link may be optional, may just let everyone in
 * index on `author_id, location_id`
 * once search bar implemented, author_id will need an index for faster search-up. maybe content does too
 * set pin default to be false, and also make sure its in true/false
-* limit on body?
+* limit on body
 
 
 ### Notes
