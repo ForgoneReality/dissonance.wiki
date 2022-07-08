@@ -8,7 +8,6 @@
 | `password_digest` | string    | not null                  |
 | `username`        | string    | not null                  |
 | `fourdigit_id`    | integer   | not null                  |
-| `usertype`        | string    | not null                  |
 | `status`          | string    | not null                  |
 | `bio`             | string    |                           |
 | `session_token`   | string    | not null, indexed, unique |
