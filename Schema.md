@@ -40,7 +40,7 @@ four digit id must have 4 digits and all are numbers from 0-9
 * has_many `users_joined`
 * has_many `users` through `servers_joined`
 * has_many `channels`
-* has_many `roles`
+* has_many `roles` (optional atm)
 * belongs_to `user` as `owner`
 
 (Not sure)
@@ -57,7 +57,6 @@ Server_link may be optional, may just let everyone in
 | `updated_at`  | datetime  | not null                       |
 
 * index on `[user1_id, user2_id], unique: true`
-* has_many `users` through `conversations_joined`
 * has_many `messages`
 
 ## `servers_joined`
