@@ -8,3 +8,7 @@ Welcome to the Dissonance, my duplicate site of discord! It includes communicati
 * [Schema](https://github.com/ForgoneReality/dissonance/wiki/Schema)
 
 * [Sample State](https://github.com/ForgoneReality/dissonance/wiki/Sample-State)
+
+* [Frontend Routes](https://github.com/ForgoneReality/dissonance/wiki/Frontend-Routes)
+
+* [Backend Routes](https://github.com/ForgoneReality/dissonance/wiki/Backend-Routes)
