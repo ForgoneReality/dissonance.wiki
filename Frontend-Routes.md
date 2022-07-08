@@ -1,6 +1,3 @@
-* `GET`
-  * `/ StaticPagesController#root`
-
 * `/login`
   * `LoginForm`
 
