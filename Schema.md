@@ -32,6 +32,7 @@ four digit id must have 4 digits and all are numbers from 0-9
 | `id`          | integer   | not null, primary key                     |
 | `server_link` | string    | not null, indexed, unique                 |
 | `name`        | string    | not null                                  |
+| `owner_id`    | integer   | not null, indexed, foreign key            |
 | `created_at`  | datetime  | not null                                  |
 | `updated_at`  | datetime  | not null                                  |
 
